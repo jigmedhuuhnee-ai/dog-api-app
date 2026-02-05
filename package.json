@@ -1,0 +1,16 @@
+{
+  "name": "dog-api-app",
+  "version": "1.0.0",
+  "description": "Dog API Application - CS359E Assignment 8",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "axios": "^1.6.0"
+  },
+  "author": "2401315081 - フーフネージグメデ",
+  "license": "ISC"
+}
